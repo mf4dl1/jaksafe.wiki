@@ -1,3 +1,5 @@
+(still a draft)
+
 # Hazard Compiler
 
 **(as stated in FSD)**
@@ -14,12 +16,14 @@ _Example_
 
 At RT 01/RW 01, the flood events happened with the following chronology (this data captured as json format and stored at MySQL table):
  
-**Date; Time; Height**
-1/1/2015; 00:00:00; 50cm
-1/1/2015; 01:00:00; 50cm
-1/1/2015; 03:00:00; 100cm
-1/1/2015; 04:00:00; 100cm
-1/1/2015; 05:00:00; 100cm
+| Date| Time| Height|
+| :----: |:----:|:----:|
+| 1/1/2015| 00:00:00 | 50cm |
+| 1/1/2015| 01:00:00 | 50cm |
+| 1/1/2015| 03:00:00 | 100cm |
+|1/1/2015|04:00:00| 100cm |
+|1/1/2015|05:00:00| 100cm |
+
 
 Question: How JakServices will compiled it for the first six hour?
 Answers: If the t0 is set at 00:00:00, so t1 = 06:00:00.
